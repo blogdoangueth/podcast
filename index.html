@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Áudios do Blog do Angueth</title>
+<meta name="description" content="Leituras comentadas e aulas do Prof. Antônio Angueth, em áudio leve (MP3 de 64 kbps, que economiza dados e espaço). Escolha uma série para ouvir aqui mesmo ou no seu aplicativo de podcast preferido.">
+<meta property="og:title" content="Áudios do Blog do Angueth">
+<meta property="og:description" content="Leituras comentadas e aulas do Prof. Antônio Angueth, em áudio leve (MP3 de 64 kbps, que economiza dados e espaço). Escolha uma série para ouvir aqui mesmo ou no seu aplicativo de podcast preferido.">
+<meta property="og:image" content="https://blogdoangueth.github.io/podcast/capas/mini/blog-do-angueth.jpg">
+<link rel="icon" href="capas/mini/blog-do-angueth.jpg">
+<style>
+:root{--fundo:#121212;--papel:#1c1c1c;--tinta:#d4d4d4;--suave:#9e9e9e;--linha:#2e2e2e;--acento:#8ab4f8;--acento2:#a8c7fa;--barra:#0a0a0a;color-scheme:dark}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--fundo);color:var(--tinta);font:17px/1.55 Georgia,"Times New Roman",serif}
+a{color:var(--acento)}
+.topo{background:var(--barra);color:var(--tinta);border-bottom:1px solid var(--linha);padding:1.2rem 1rem}
+.topo div{max-width:56rem;margin:auto;display:flex;gap:1rem;align-items:center}
+.topo img{width:56px;height:56px;border-radius:50%}
+.topo a{color:var(--tinta);text-decoration:none}
+.topo h1{font-size:1.35rem;margin:0;font-weight:normal;letter-spacing:.02em}
+main{max-width:56rem;margin:auto;padding:1.5rem 1rem 7rem}
+h2{font-weight:normal;font-size:1.5rem;margin:2rem 0 .8rem;border-bottom:1px solid var(--linha);padding-bottom:.3rem}
+.intro{color:var(--suave);font-size:1.05rem}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));gap:1.2rem}
+.cartao{background:var(--papel);border:1px solid var(--linha);border-radius:8px;overflow:hidden;text-decoration:none;color:inherit;display:block}
+.cartao:hover{border-color:var(--acento)}
+.cartao img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+.cartao div{padding:.8rem 1rem}
+.cartao b{display:block;font-weight:normal;font-size:1.1rem}
+.cartao small{color:var(--suave);font-family:system-ui,sans-serif}
+.antigo{display:flex;gap:1.2rem;background:var(--papel);border:1px solid var(--linha);border-radius:8px;padding:1rem;align-items:flex-start}
+.antigo img{width:120px;height:120px;border-radius:6px}
+.botoes{display:flex;flex-wrap:wrap;gap:.5rem;margin:.8rem 0;font-family:system-ui,sans-serif}
+.botoes a,.botoes button{font:inherit;font-size:.9rem;padding:.45rem .8rem;border-radius:999px;border:1px solid var(--acento);color:var(--acento);background:transparent;text-decoration:none;cursor:pointer}
+.botoes a:hover,.botoes button:hover{background:var(--acento);color:#121212}
+.cabeca{display:flex;gap:1.5rem;align-items:flex-start}
+.cabeca img{width:200px;height:200px;border-radius:8px;flex:none}
+.cabeca h2{border:0;margin-top:0}
+.ep{background:var(--papel);border:1px solid var(--linha);border-radius:8px;padding:1rem;margin:.8rem 0}
+.ep.tocando{border-color:var(--acento);box-shadow:0 0 0 1px var(--acento)}
+.ep h3{margin:0;font-weight:normal;font-size:1.15rem;display:flex;gap:.7rem;align-items:baseline}
+.ep h3 span{color:var(--acento);font-family:system-ui,sans-serif;font-size:.85rem;font-weight:600}
+.meta{color:var(--suave);font-family:system-ui,sans-serif;font-size:.85rem;margin:.2rem 0 .5rem}
+.ep p{margin:.4rem 0}
+.tocar{font:600 .9rem system-ui,sans-serif;background:var(--acento);color:#121212;border:0;border-radius:999px;padding:.45rem 1rem;cursor:pointer}
+.tocar:hover{background:var(--acento2)}
+.ep .linhas{font-family:system-ui,sans-serif;font-size:.85rem;display:flex;gap:1rem;align-items:center;flex-wrap:wrap;margin-top:.5rem}
+details{margin-top:.5rem;font-family:system-ui,sans-serif;font-size:.9rem}
+summary{cursor:pointer;color:var(--suave)}
+details ol{list-style:none;padding:0;margin:.4rem 0 0}
+details li{padding:.15rem 0}
+details li button{font:inherit;color:var(--acento);background:none;border:0;padding:0;cursor:pointer;min-width:4.2rem;text-align:left}
+.player{position:fixed;left:0;right:0;bottom:0;background:var(--barra);color:var(--tinta);border-top:1px solid var(--linha);padding:.6rem 1rem;display:none;font-family:system-ui,sans-serif;font-size:.9rem}
+.player div{max-width:56rem;margin:auto}
+.player audio{width:100%;margin-top:.3rem}
+footer{max-width:56rem;margin:auto;padding:1rem;color:var(--suave);font-family:system-ui,sans-serif;font-size:.85rem;text-align:center}
+@media (max-width:600px){.cabeca{flex-direction:column}.cabeca img{width:140px;height:140px}.antigo{flex-direction:column}}
+</style>
+</head>
+<body>
+<header class="topo"><div><a href="./"><img src="capas/mini/blog-do-angueth.jpg" alt=""></a><a href="./"><h1>Áudios do Blog do Angueth</h1></a></div></header>
+<main>
+<p class="intro">Leituras comentadas e aulas do Prof. Antônio Angueth, em áudio leve (MP3 de 64 kbps, que economiza dados e espaço). Escolha uma série para ouvir aqui mesmo ou no seu aplicativo de podcast preferido.</p>
+<h2>Séries</h2>
+<div class="grade"><a class="cartao" href="libido-dominandi.html"><img src="capas/mini/capa-libido-dominandi.jpg" alt=""><div><b>Libido Dominandi - Leitura Comentada</b><small>18 episódios · 27 h</small></div></a></div>
+<h2>Acervo 2019–2025</h2>
+<div class="antigo"><img src="capas/mini/blog-do-angueth.jpg" alt=""><div><p>Mais de 1.100 episódios gravados entre 2019 e 2025. Por enquanto ficam no programa “Blog do Angueth”; aos poucos serão organizados aqui, série por série.</p><div class="botoes"><a href="https://open.spotify.com/show/7jLAQL1mCHSnRWKamlg5BM" rel="noopener">Spotify</a><a href="https://podcasts.apple.com/br/podcast/blog-do-angueth/id1484858165" rel="noopener">Apple Podcasts</a></div></div></div>
+<h2>Como ouvir</h2>
+<p>Toque em uma série e depois em <b>▶ Ouvir</b>: o áudio toca aqui mesmo, sem instalar nada, e a página lembra onde você parou. Se preferir um aplicativo de podcast, use os botões da série; em qualquer aplicativo que aceite RSS, cole o endereço copiado em <b>Copiar RSS</b>.</p>
+</main>
+<footer><a href="https://linktr.ee/blogdoangueth">Todos os links do Blog do Angueth</a> · <a href="https://www.youtube.com/@blogdoangueth">Canal no YouTube</a></footer>
+<script>
+function copiarRss(b){var u=b.dataset.rss;(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(function(){b.textContent='Endereço copiado!'},function(){prompt('Copie o endereço do feed:',u)});setTimeout(function(){b.textContent='Copiar RSS'},2500)}
+</script>
+</body>
+</html>
