@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
 <channel>
-<title>Quaresma 2021</title>
+<title>A Divinização do Sofrimento e O Purgatório - Quaresma 2021</title>
 <link>https://www.youtube.com/playlist?list=PLGDmn5IpXWD_BV-ezg6SsOrZ1cbASXxrr</link>
 <atom:link href="https://blogdoangueth.github.io/podcast/quaresma-2021.xml" rel="self" type="application/rss+xml"/>
 <language>pt-br</language>
@@ -10,7 +10,7 @@
 <itunes:author>Antônio Angueth</itunes:author>
 <itunes:owner><itunes:name>Antônio Angueth</itunes:name><itunes:email>blogdoangueth@gmail.com</itunes:email></itunes:owner>
 <itunes:image href="https://blogdoangueth.github.io/podcast/capas/capa-quaresma-2021.jpg"/>
-<image><url>https://blogdoangueth.github.io/podcast/capas/capa-quaresma-2021.jpg</url><title>Quaresma 2021</title><link>https://www.youtube.com/playlist?list=PLGDmn5IpXWD_BV-ezg6SsOrZ1cbASXxrr</link></image>
+<image><url>https://blogdoangueth.github.io/podcast/capas/capa-quaresma-2021.jpg</url><title>A Divinização do Sofrimento e O Purgatório - Quaresma 2021</title><link>https://www.youtube.com/playlist?list=PLGDmn5IpXWD_BV-ezg6SsOrZ1cbASXxrr</link></image>
 <itunes:category text="Education"/>
 <itunes:explicit>false</itunes:explicit>
 <itunes:type>serial</itunes:type>
